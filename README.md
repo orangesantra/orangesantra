@@ -108,6 +108,10 @@ A collection of my notable Web3 works.
 
 ---
 
+## Articles
+
+- [Generation loss: how AI agents quietly forget what they could do](https://medium.com/@soliditydevxyz/generation-loss-how-ai-agents-quietly-forget-what-they-could-do-2a5407b36581?sharedUserId=soliditydevxyz)
+
 ## Experience
 
 - Smart Contract Dev & Protocol researcher - [Masma]()
@@ -118,8 +122,6 @@ A collection of my notable Web3 works.
 - Finalist IBCOL 2023
 - Winner of National Technology and Entrepreneurship Summit 2021
 
-## Articles
 
-- Some top articles related to agentic harness security coming soon ...
 
 
