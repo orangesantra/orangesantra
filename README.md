@@ -3,9 +3,8 @@
 
 ## About Me
 
-I am a smart contract developer & security researcher with more than **3 years in Web3** with around **1.5 years focused on security research**, primarily auditing DeFi protocols across multiple ecosystems. I specialize in **Solidity** and **Rust**, having audited codebases ranging from DEXs, lending protocols, and stablecoin systems to RWA tokenization and cross-chain infrastructure, and successfully reported **60+ High/Medium** severity vulnerabilities.
+I am a smart contract developer & security researcher with more than **3 years in Web3** with around **1.5 years focused on security research**, primarily auditing DeFi protocols across multiple ecosystems. I specialize in **Solidity**, **Rust**, **Move**, **DAML** having audited codebases ranging from DEXs, lending protocols, and stablecoin systems to RWA tokenization and cross-chain infrastructure, and successfully reported **60+ High/Medium** severity vulnerabilities.
 
-Currently learning **zero-knowledge proofs** and **agentic security**.
 
 ### Contacts
 
