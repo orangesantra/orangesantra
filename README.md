@@ -112,6 +112,7 @@ A collection of my notable Web3 works.
 
 - [Generation loss: how AI agents quietly forget what they could do](https://medium.com/@soliditydevxyz/generation-loss-how-ai-agents-quietly-forget-what-they-could-do-2a5407b36581?sharedUserId=soliditydevxyz)
 - [The second look: how to prove an AI agent's next pass did something new](https://medium.com/@soliditydevxyz/the-second-look-how-to-prove-an-ai-agents-next-pass-did-something-new-754f3df9fc9c)
+- [Crying wolf: how an AI agent’s checks stop telling you anything](https://medium.com/@soliditydevxyz/crying-wolf-how-an-ai-agents-checks-stop-telling-you-anything-719f9128aa15)
 
 ## Experience
 
