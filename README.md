@@ -61,19 +61,26 @@ Coming soon!
 | HackenProof | Solidity | [Rain](https://dashboard.hackenproof.com/user/programs/rain-usdr-smart-contract-audit-contest-sept-2026) | Prediction Market | **5 H**, **4 M** | - |
 | Sherlock | Solidity | [Metric]() | CLOB | **1 M** | - |
 | Cantina | Solidity | [Morpho-Midnight]() | Lending Infra | **1 L** | - |
+| Sherlock | Solidity | [Tare](https://audits.sherlock.xyz/contests/1263) | Staking and Lending Infra | No H/M severity contest| - |
+| Sherlock | Solidity | [SuperFluid](https://audits.sherlock.xyz/contests/1263) | Options and Investment | No H/M severity contest| - |
 | Codespect/SpecSiege | Solidity | [ERC6909-Bond-Platform]() | Bond Infrastructure and Account Abstraction | **1 M**, **4 L** | - |
 | Cantina | Solidity | [RevertStable-Swaps](https://cantina.xyz/competitions/e55ee7b9-6c99-42f8-8338-39f3dd134ef3) | Lending Infrastructure | **1 H** | - |
+| Sherlock | Solidity | [Flying Tulip](https://audits.sherlock.xyz/contests/1223) | Options and Investment | No H/M severity contest| - |
+| Sherlock | Solidity | [Aave V4](https://audits.sherlock.xyz/contests/1209?filter=judging) | Lending | No H/M severity contest | - |
 | Sherlock | Move/Sui | [Current Finance](https://audits.sherlock.xyz/contests/1256?filter=questions) | Leveraged Yield and Margin Markets | **1 M** | - |
 | Code4rena | Solidity | [SukukFi](https://code4rena.com/audits/2025-11-sukukfi) | Profit sharing debt protocol | **1 M, 1 L** | - |
 | Cantina | Solidity | [Avon](https://cantina.xyz/competitions/708eecf5-a6a0-46c1-a949-277f7408decc/leaderboard) | Lending Infrastructure and OrderBook | **2 M** | - |
 | Sherlock | Rust/Dango Chain | [Dango Dex]() | OrderBook on Dango Chain | **3 L** | - |
 | Cantina | Solidity | [Kuru Finance](https://cantina.xyz/code/cdce21ba-b787-4df4-9c56-b31d085388e7/overview) | OrderBook | **2 H** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/KuruFinance.md) |
+| Sherlock | Solidity | [OpenCover Insured Vaults](https://audits.sherlock.xyz/contests/1222) | On-chain DeFi insurance | No H/M severity contest | - |
 | Sherlock | Solidity | [Rezerve Money]() | Stablecoin | **1 H** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/RezerveMony.md) |
 | Cantina | Solidity | [Succinct](https://cantina.xyz/competitions/bd882748-077e-4e55-853f-f8df70109dbb?utm_source=x&utm_medium=social&utm_campaign=july) | Decentralized ZK proof marketplace | **1 M** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/Succinet.md) |
 | Sherlock | Solidity | [DODO Finance](https://audits.sherlock.xyz/contests/852) | Cross-Chain DEX and Liquidity Management | **2 H** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/DODO_FInance.md) |
 | Cantina | Solidity | [Alchemix V3](https://cantina.xyz/competitions/e68909e6-3491-4a94-a707-ecf0c89cf72a) | Self Repaying loans | **2 H, 3 M, 2 L** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/AlchemixV3.md) |
 | Cantina | Solidity | [Badger DAO](https://cantina.xyz/competitions/f57ffb47-0ded-4f04-bcec-ecd7d47fad58) | Stablecoin | **2 L** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/BadgerDAO.md) |
+| Sherlock | Solidity | [DeBank](https://audits.sherlock.xyz/contests/852) | DEX and router aggregator | No H/M severity contest | - |
 | Codehawks | Solidity | [RAAC](https://codehawks.cyfrin.io/c/2025-02-raac) | RWA Tokenization | **9 H, 8 M, 10 L** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/RAAC.md) |
+| Sherlock | Solidity | [Pinlink](https://audits.sherlock.xyz/contests/852) | DePIN | No H/M severity contest | - |
 | Cantina | Solidity | [DAAO](https://cantina.xyz/competitions/bd43bdd1-bc7f-473b-96c0-d35d37f3db33/leaderboard) | Automated Fundraising | **2 H, 1 M, 3 L** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/DAAO.md) |
 | Code4rena | Solidity | [Lambo Win](https://code4rena.com/audits/2024-12-lambowin) | Liquidity Provision | **1 H** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/LamboWin.md) |
 | Sherlock | Solidity | [Plaza Finance](https://audits.sherlock.xyz/contests/682/leaderboard) | Programmable Derivatives | **2 H, 1 M** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/PlazaFinance.md) |
@@ -81,13 +88,13 @@ Coming soon!
 | Cantina | Solidity | [HyperLend](https://cantina.xyz/competitions/cd180bb3-5d7d-46ed-8b99-d905e54a9d0b/leaderboard) | Lending Protocol | **1 H, 2 L** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/HyperLend.md) |
 | Cantina | Solidity | [Coinbase SpendPermissions]() | Token Allowance | **1 L** | [📄](https://github.com/orangesantra/Audits/blob/main/Reports/Coinbase.md) |
 | Cantina | Solidity | [Ammalgam](https://cantina.xyz/competitions/02c29467-cb27-4beb-b2ef-500ad95e1a51) | Uniswap V2 fork DLEX | **1 solo H** → Informational | [📄]() |
-| Sherlock | Solidity | [Tare](https://audits.sherlock.xyz/contests/1263) | Staking and Lending Infra | No H/M severity contest| - |
-| Sherlock | Solidity | [SuperFluid](https://audits.sherlock.xyz/contests/1263) | Options and Investment | No H/M severity contest| - |
-| Sherlock | Solidity | [Flying Tulip](https://audits.sherlock.xyz/contests/1223) | Options and Investment | No H/M severity contest| - |
-| Sherlock | Solidity | [Aave V4](https://audits.sherlock.xyz/contests/1209?filter=judging) | Lending | No H/M severity contest | - |
-| Sherlock | Solidity | [OpenCover Insured Vaults](https://audits.sherlock.xyz/contests/1222) | On-chain DeFi insurance | No H/M severity contest | - |
-| Sherlock | Solidity | [DeBank](https://audits.sherlock.xyz/contests/852) | DEX and router aggregator | No H/M severity contest | - |
-| Sherlock | Solidity | [Pinlink](https://audits.sherlock.xyz/contests/852) | DePIN | No H/M severity contest | - |
+
+
+
+
+
+
+
 
 ---
 
