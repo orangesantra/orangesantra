@@ -17,12 +17,6 @@ I am a smart contract developer & security researcher with more than **3 years i
 
 ---
 
-## Autonomous AI bughunter benchmarks
-
-Coming soon!
-
----
-
 ## Audit Portfolio
 
 > Competed on **Sherlock** &nbsp;·&nbsp; **Code4rena** &nbsp;·&nbsp; **Cantina** &nbsp;·&nbsp; **CodeHawks** &nbsp;·&nbsp; **HackenProof**
@@ -56,7 +50,7 @@ Coming soon!
 
 | Platform | Language | Contest | Description | Findings | Report |
 |:---------|:---------|:--------|:------------|:---------|:------:|
-| Sherlock | Solidity | [Onlend]() | Lending | **2 M**, **1I** | - |
+| Sherlock Audit Engine | Solidity | [Onlend]() | Lending | **2 M**, **1 I**, **4 Neutrals** | - |
 | Cantina | Solidity | [Revertv4-lend]() | Lending | **2 H**, **3 M**, **15 L** | - |
 | HackenProof | Solidity | [Rain](https://dashboard.hackenproof.com/user/programs/rain-usdr-smart-contract-audit-contest-sept-2026) | Prediction Market | **5 H**, **4 M** | - |
 | Sherlock | Solidity | [Metric]() | CLOB | **1 M** | - |
